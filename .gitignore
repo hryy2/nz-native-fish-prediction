@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+node_modules/
+*.pkl
+*.db
+.DS_Store
+# 大数据集不进仓库,获取方式见 data/README.md
+data/nzffdms.csv
+data/*.xlsx

@@ -1,0 +1,15 @@
+Code
+----
+No licence has been chosen for the code in this repository yet, so default
+copyright applies.
+
+Data
+----
+The data files in data/ are not covered by the licence of the code. They are
+derived from the New Zealand Freshwater Fish Database (NIWA) and are shared
+under CC BY-NC 3.0 NZ: credit NIWA, no commercial use. See data/LICENSE.md.
+
+Photos
+------
+The photos in data/images/ each have their own licence.
+See data/images/README.md.
