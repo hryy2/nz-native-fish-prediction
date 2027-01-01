@@ -23,7 +23,7 @@ st.set_page_config(
     menu_items={
         'Get Help': None,
         'Report a bug': None,
-        'About': 'ML-powered NZ native fish habitat prediction — Massey University 158.755'
+        'About': 'ML-powered NZ native fish habitat prediction'
     }
 )
 
@@ -659,7 +659,6 @@ st.sidebar.markdown("""
   <img src="https://upload.wikimedia.org/wikipedia/en/5/5e/Massey_University_Logo.svg"
        style="height:40px;margin-bottom:0.3rem;" alt="Massey University">
   <div style="font-size:0.7rem;color:#8888AA;">Te Kunenga ki Purehuroa</div>
-  <div style="font-size:0.65rem;color:#8888AA;">158.755 · Project 4 · 2026 S1</div>
 </div>
 """, unsafe_allow_html=True)
 
@@ -1435,7 +1434,7 @@ with tab4:
     st.markdown(f"""
     **Authors:** Ruoyang Hou and two teammates
 
-    **158.755 — Data Science & Machine Learning** | Massey University | 2026 S1 | Project 4
+    **Data Science & Machine Learning** | Massey University
 
     **10 Native Species:** Longfin Eel, Shortfin Eel, Common Bully, Koura, Upland Bully,
     Inanga, Redfin Bully, Banded Kokopu, Koaro, Torrentfish
