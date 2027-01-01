@@ -654,14 +654,6 @@ for col, (val, label) in zip(cols, stat_items):
 # ============================================================
 # Sidebar
 # ============================================================
-st.sidebar.markdown("""
-<div style="text-align:center;padding:0.3rem 0 0.8rem 0;border-bottom:1px solid rgba(26,58,82,0.5);margin-bottom:0.5rem;">
-  <img src="https://upload.wikimedia.org/wikipedia/en/5/5e/Massey_University_Logo.svg"
-       style="height:40px;margin-bottom:0.3rem;" alt="Massey University">
-  <div style="font-size:0.7rem;color:#8888AA;">Te Kunenga ki Purehuroa</div>
-</div>
-""", unsafe_allow_html=True)
-
 # ---- Species selector (native selectbox for speed) ----
 st.sidebar.markdown("**🐟 Select Species**")
 
